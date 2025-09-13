@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-background text-gray-100 antialiased;
+}
+
+.card {
+  @apply bg-surface/80 backdrop-blur rounded-xl border border-white/5 shadow-lg shadow-black/40;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-lg bg-primary/20 text-primary hover:bg-primary/30 transition-colors px-4 py-2 font-medium;
+}
+
+.container-responsive {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
